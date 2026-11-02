@@ -24,6 +24,7 @@ Cartesian Tree: { kind: algorithm }
 Union-Find: { kind: algorithm }
 Trie: { kind: algorithm }
 Suffix Automaton: { kind: algorithm }
+Z algorithm: { kind: algorithm }
 スタック: { kind: algorithm }
 累積和: { kind: algorithm }
 いもす法: { kind: algorithm }
