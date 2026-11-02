@@ -99,7 +99,10 @@ if (problem) {
 			samcoding[1];
 		index = samcoding[2].toUpperCase();
 		// 問題ページの <title> には問題名がないので本文の "A. 問題名" から取る。既定はウズベク語なので英語にする
-		const html = await fetchHtml(problem, { Cookie: 'django_language=en' });
+		// コンテスト側のページは未ログインだと 403 になることがある(Round 10)ので、常設版から取る
+		const html = await fetchHtml(`https://samcoding.uz/problems/${samcoding[1]}/${samcoding[2]}`, {
+			Cookie: 'django_language=en',
+		});
 		const m = html?.match(new RegExp(`>\\s*${index}\\.\\s*([^<]+?)\\s*<`));
 		if (!nameArg && m) name = unescape(m[1]);
 		// コンテストの問題はコンテストの外の問題ページにも置かれる
