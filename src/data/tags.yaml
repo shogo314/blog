@@ -42,6 +42,7 @@ DP: { kind: algorithm }
 bit DP: { kind: algorithm }
 シミュレーション: { kind: algorithm }
 ダイクストラ法: { kind: algorithm }
+幅優先探索: { kind: algorithm }
 強連結成分分解: { kind: algorithm }
 素因数分解: { kind: algorithm }
 ビット演算: { kind: algorithm }
