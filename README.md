@@ -1,6 +1,6 @@
 # blog
 
-https://shogo314.github.io/blog/ のソースです。[Astro](https://astro.build) + [Starlight](https://starlight.astro.build) + [starlight-blog](https://github.com/HiDeoo/starlight-blog) で作っています。
+https://shogo314.com/blog/ のソースです。[Astro](https://astro.build) + [Starlight](https://starlight.astro.build) + [starlight-blog](https://github.com/HiDeoo/starlight-blog) で作っています。
 
 ## 記事の書き方
 

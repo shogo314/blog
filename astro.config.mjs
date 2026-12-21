@@ -8,7 +8,7 @@ import rehypeUiuaInlineCode from './src/lib/rehype-uiua-inline-code.mjs';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://shogo314.github.io',
+	site: 'https://shogo314.com',
 	base: '/blog',
 	markdown: {
 		remarkPlugins: [remarkMath],
@@ -36,7 +36,7 @@ export default defineConfig({
 			},
 			customCss: ['katex/dist/katex.min.css', './src/styles/blog.css'],
 			social: [
-				{ icon: 'open-book', label: 'ホーム', href: 'https://shogo314.github.io/' },
+				{ icon: 'open-book', label: 'ホーム', href: 'https://shogo314.com/' },
 				{ icon: 'github', label: 'GitHub', href: 'https://github.com/shogo314' },
 				{ icon: 'x.com', label: 'X', href: 'https://x.com/shogo3142' },
 				{ icon: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@shogo3142' },
